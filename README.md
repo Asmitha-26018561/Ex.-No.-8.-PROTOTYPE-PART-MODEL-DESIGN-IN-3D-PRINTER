@@ -30,7 +30,6 @@
 <img width="1576" height="938" alt="Screenshot 2026-12-06 195741" src="https://github.com/user-attachments/assets/b6642de4-ccb0-4041-bc40-c0613659ca12" />
 <img width="1587" height="927" alt="Screenshot 2026-12-06 193801" src="https://github.com/user-attachments/assets/0ce6a54c-1034-4064-9f79-03acaa7cb005" />
 <img width="1577" height="942" alt="Screenshot 2026-12-06 194139" src="https://github.com/user-attachments/assets/8a8e2892-3ca3-4f12-b758-7eb3ae376171" />
-<img width="1587" height="927" alt="Screenshot 2026-12-06 193801" src="https://github.com/user-attachments/assets/f4a3b44b-1b18-426d-9c73-6fc8a59aec5c" />
 
 
 ### Name:V.ASMITHA
